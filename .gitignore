@@ -1,0 +1,9 @@
+# Node modules
+node_modules/
+**/node_modules/
+
+# React build folder
+frontend/build/
+
+# Environment files
+*.env
